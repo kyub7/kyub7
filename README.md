@@ -1,8 +1,6 @@
 # Kyubin Park
 
-I make music and write audio software. At [Dossie](https://dossie.app/) I work on finding samples by ear, taking recordings apart and giving old favourites another turn in the queue.
-
-[Personal site](https://kyub7.github.io/)
+[Personal site](https://kyub7.github.io/) · [Dossie](https://dossie.app/)
 
 ## Selected projects
 
